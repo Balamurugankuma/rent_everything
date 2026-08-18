@@ -1,0 +1,27 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Top Right Ribbon Fold Back Triangle -->
+  <path d="M 230 35 L 285 10 L 265 65 Z" fill="#055E7C"/>
+  
+  <!-- Bottom Left Ribbon Fold Back Triangle -->
+  <path d="M 70 165 L 15 190 L 35 135 Z" fill="#055E7C"/>
+
+  <!-- Main Badge Outer Shell -->
+  <path d="M 65 35 
+           H 230 
+           C 252 35 265 48 265 70 
+           V 130 
+           C 265 152 252 165 230 165 
+           H 70 
+           C 48 165 35 152 35 130 
+           V 70 
+           C 35 48 48 35 65 35 Z" fill="#087C9F"/>
+
+  <!-- Top Right Outer Ribbon Point -->
+  <path d="M 230 35 L 295 10 L 265 65 Z" fill="#087C9F"/>
+
+  <!-- Bottom Left Outer Ribbon Point -->
+  <path d="M 70 165 L 5 190 L 35 135 Z" fill="#087C9F"/>
+
+  <!-- Center White Capital R -->
+  <text x="148" y="132" font-family="'Times New Roman', Georgia, 'Playfair Display', serif" font-size="102" font-weight="bold" fill="#FFFFFF" text-anchor="middle">R</text>
+</svg>

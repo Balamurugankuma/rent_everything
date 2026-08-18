@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "919898334330",
+    "project_id": "rent-everything-e66e2",
+    "storage_bucket": "rent-everything-e66e2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:919898334330:android:6ce14aef5f71e9e98a47c3",
+        "android_client_info": {
+          "package_name": "com.example.rent_everything"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1wSUvjs7ppKzCT5xkT-mVQ3ohPHIf1lo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
